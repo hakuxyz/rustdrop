@@ -1,3 +1,5 @@
+[![Codeberg](https://img.shields.io/badge/mirror-Codeberg-2185D0?logo=codeberg&logoColor=white)](https://codeberg.org/hakuxyz/rustdrop)
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/hakuxyz/rustdrop/main/assets/icon.svg" width="96" alt="RustDrop icon" />
 </p>
